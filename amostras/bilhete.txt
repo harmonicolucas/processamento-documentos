@@ -1,0 +1,5 @@
+Bilhete de identidade
+Nome: pessoa de exemplo
+Data de nascimento 04/07/1999
+Nacionalidade mocambicana
+Validade 04/07/2029

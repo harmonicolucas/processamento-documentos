@@ -1,0 +1,5 @@
+Fatura n. 184
+NUIT 400000001
+Data 12/03/2024
+IVA incluido
+Total 1 250,00 MT
