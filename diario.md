@@ -3,3 +3,4 @@
 - 2024-04-08: Juntar textos de exemplo.
 - 2024-04-10: Deixar o recado sem tipo como desconhecido.
 - 2024-04-11: Rever a contagem de palavras de cada tipo.
+- 2024-04-14: Mostrar o resultado no terminal.
