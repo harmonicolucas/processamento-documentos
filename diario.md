@@ -11,3 +11,4 @@
 - 2024-04-22: Ler valores em MT e MZN (22/04/2024).
 - 2024-04-25: Juntar textos de exemplo (25/04/2024).
 - 2024-04-26: Deixar o recado sem tipo como desconhecido (26/04/2024).
+- 2024-04-29: Rever a contagem de palavras de cada tipo (29/04/2024).
