@@ -23,3 +23,4 @@
 - 2024-05-14: Rever a contagem de palavras de cada tipo (14/05/2024).
 - 2024-05-15: Mostrar o resultado no terminal (15/05/2024).
 - 2024-05-16: Conferir a fatura de exemplo (16/05/2024).
+- 2024-05-16: Revisao do mesmo dia.
