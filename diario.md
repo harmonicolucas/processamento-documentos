@@ -48,3 +48,4 @@
 - 2024-07-05: Juntar textos de exemplo (05/07/2024).
 - 2024-07-07: Deixar o recado sem tipo como desconhecido (07/07/2024).
 - 2024-07-09: Rever a contagem de palavras de cada tipo (09/07/2024).
+- 2024-07-10: Mostrar o resultado no terminal (10/07/2024).
