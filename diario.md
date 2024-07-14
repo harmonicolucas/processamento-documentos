@@ -50,3 +50,4 @@
 - 2024-07-09: Rever a contagem de palavras de cada tipo (09/07/2024).
 - 2024-07-10: Mostrar o resultado no terminal (10/07/2024).
 - 2024-07-14: Conferir a fatura de exemplo (14/07/2024).
+- 2024-07-14: Revisao do mesmo dia.
