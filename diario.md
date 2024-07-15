@@ -51,3 +51,4 @@
 - 2024-07-10: Mostrar o resultado no terminal (10/07/2024).
 - 2024-07-14: Conferir a fatura de exemplo (14/07/2024).
 - 2024-07-14: Revisao do mesmo dia.
+- 2024-07-15: Separar fatura, recibo, contrato e bilhete (15/07/2024).
