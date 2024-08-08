@@ -62,3 +62,4 @@
 - 2024-08-02: Revisao do mesmo dia.
 - 2024-08-04: Separar fatura, recibo, contrato e bilhete (04/08/2024).
 - 2024-08-06: Ler datas no formato dd/mm/aaaa (06/08/2024).
+- 2024-08-08: Ler valores em MT e MZN (08/08/2024).
