@@ -67,3 +67,4 @@
 - 2024-08-13: Deixar o recado sem tipo como desconhecido (13/08/2024).
 - 2024-08-15: Rever a contagem de palavras de cada tipo (15/08/2024).
 - 2024-08-17: Mostrar o resultado no terminal (17/08/2024).
+- 2024-08-20: Conferir a fatura de exemplo (20/08/2024).
