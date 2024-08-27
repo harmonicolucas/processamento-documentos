@@ -73,3 +73,4 @@
 - 2024-08-22: Ler datas no formato dd/mm/aaaa (22/08/2024).
 - 2024-08-23: Ler valores em MT e MZN (23/08/2024).
 - 2024-08-26: Juntar textos de exemplo (26/08/2024).
+- 2024-08-27: Deixar o recado sem tipo como desconhecido (27/08/2024).
