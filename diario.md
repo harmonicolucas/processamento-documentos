@@ -79,3 +79,4 @@
 - 2024-09-09: Conferir a fatura de exemplo (09/09/2024).
 - 2024-09-09: Revisao do mesmo dia.
 - 2024-09-13: Separar fatura, recibo, contrato e bilhete (13/09/2024).
+- 2024-09-17: Ler datas no formato dd/mm/aaaa (17/09/2024).
