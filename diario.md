@@ -100,3 +100,4 @@
 - 2024-10-28: Ler datas no formato dd/mm/aaaa (28/10/2024).
 - 2024-10-29: Ler valores em MT e MZN (29/10/2024).
 - 2024-11-04: Juntar textos de exemplo (04/11/2024).
+- 2024-11-07: Deixar o recado sem tipo como desconhecido (07/11/2024).
