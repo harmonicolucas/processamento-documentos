@@ -102,3 +102,4 @@
 - 2024-11-04: Juntar textos de exemplo (04/11/2024).
 - 2024-11-07: Deixar o recado sem tipo como desconhecido (07/11/2024).
 - 2024-11-12: Rever a contagem de palavras de cada tipo (12/11/2024).
+- 2024-11-14: Mostrar o resultado no terminal (14/11/2024).
