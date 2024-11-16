@@ -104,3 +104,4 @@
 - 2024-11-12: Rever a contagem de palavras de cada tipo (12/11/2024).
 - 2024-11-14: Mostrar o resultado no terminal (14/11/2024).
 - 2024-11-16: Conferir a fatura de exemplo (16/11/2024).
+- 2024-11-16: Revisao do mesmo dia.
