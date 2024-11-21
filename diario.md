@@ -106,3 +106,4 @@
 - 2024-11-16: Conferir a fatura de exemplo (16/11/2024).
 - 2024-11-16: Revisao do mesmo dia.
 - 2024-11-20: Separar fatura, recibo, contrato e bilhete (20/11/2024).
+- 2024-11-21: Ler datas no formato dd/mm/aaaa (21/11/2024).
