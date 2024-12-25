@@ -116,3 +116,4 @@
 - 2024-12-13: Revisao do mesmo dia.
 - 2024-12-19: Separar fatura, recibo, contrato e bilhete (19/12/2024).
 - 2024-12-23: Ler datas no formato dd/mm/aaaa (23/12/2024).
+- 2024-12-25: Ler valores em MT e MZN (25/12/2024).
