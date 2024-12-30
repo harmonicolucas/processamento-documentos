@@ -117,3 +117,4 @@
 - 2024-12-19: Separar fatura, recibo, contrato e bilhete (19/12/2024).
 - 2024-12-23: Ler datas no formato dd/mm/aaaa (23/12/2024).
 - 2024-12-25: Ler valores em MT e MZN (25/12/2024).
+- 2024-12-30: Juntar textos de exemplo (30/12/2024).
