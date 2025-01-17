@@ -121,3 +121,4 @@
 - 2025-01-07: Deixar o recado sem tipo como desconhecido (07/01/2025).
 - 2025-01-08: Rever a contagem de palavras de cada tipo (08/01/2025).
 - 2025-01-12: Mostrar o resultado no terminal (12/01/2025).
+- 2025-01-17: Conferir a fatura de exemplo (17/01/2025).
