@@ -123,3 +123,4 @@
 - 2025-01-12: Mostrar o resultado no terminal (12/01/2025).
 - 2025-01-17: Conferir a fatura de exemplo (17/01/2025).
 - 2025-01-17: Revisao do mesmo dia.
+- 2025-01-23: Separar fatura, recibo, contrato e bilhete (23/01/2025).
