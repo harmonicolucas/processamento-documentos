@@ -127,3 +127,4 @@
 - 2025-02-03: Ler datas no formato dd/mm/aaaa (03/02/2025).
 - 2025-02-05: Ler valores em MT e MZN (05/02/2025).
 - 2025-02-12: Juntar textos de exemplo (12/02/2025).
+- 2025-02-16: Deixar o recado sem tipo como desconhecido (16/02/2025).
