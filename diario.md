@@ -131,3 +131,4 @@
 - 2025-02-18: Rever a contagem de palavras de cada tipo (18/02/2025).
 - 2025-02-20: Mostrar o resultado no terminal (20/02/2025).
 - 2025-02-23: Conferir a fatura de exemplo (23/02/2025).
+- 2025-02-23: Revisao do mesmo dia.
