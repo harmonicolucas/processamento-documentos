@@ -134,3 +134,4 @@
 - 2025-02-23: Revisao do mesmo dia.
 - 2025-03-05: Separar fatura, recibo, contrato e bilhete (05/03/2025).
 - 2025-03-07: Ler datas no formato dd/mm/aaaa (07/03/2025).
+- 2025-03-11: Ler valores em MT e MZN (11/03/2025).
