@@ -146,3 +146,4 @@
 - 2025-04-07: Ler valores em MT e MZN (07/04/2025).
 - 2025-04-09: Juntar textos de exemplo (09/04/2025).
 - 2025-04-12: Deixar o recado sem tipo como desconhecido (12/04/2025).
+- 2025-04-16: Rever a contagem de palavras de cada tipo (16/04/2025).
