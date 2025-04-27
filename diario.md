@@ -150,3 +150,4 @@
 - 2025-04-21: Mostrar o resultado no terminal (21/04/2025).
 - 2025-04-23: Conferir a fatura de exemplo (23/04/2025).
 - 2025-04-23: Revisao do mesmo dia.
+- 2025-04-27: Separar fatura, recibo, contrato e bilhete (27/04/2025).
