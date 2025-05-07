@@ -153,3 +153,4 @@
 - 2025-04-27: Separar fatura, recibo, contrato e bilhete (27/04/2025).
 - 2025-04-30: Ler datas no formato dd/mm/aaaa (30/04/2025).
 - 2025-05-02: Ler valores em MT e MZN (02/05/2025).
+- 2025-05-07: Juntar textos de exemplo (07/05/2025).
