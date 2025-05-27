@@ -160,3 +160,4 @@
 - 2025-05-22: Conferir a fatura de exemplo (22/05/2025).
 - 2025-05-22: Revisao do mesmo dia.
 - 2025-05-25: Separar fatura, recibo, contrato e bilhete (25/05/2025).
+- 2025-05-27: Ler datas no formato dd/mm/aaaa (27/05/2025).
