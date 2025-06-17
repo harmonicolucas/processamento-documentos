@@ -167,3 +167,4 @@
 - 2025-06-06: Rever a contagem de palavras de cada tipo (06/06/2025).
 - 2025-06-14: Mostrar o resultado no terminal (14/06/2025).
 - 2025-06-17: Conferir a fatura de exemplo (17/06/2025).
+- 2025-06-17: Revisao do mesmo dia.
