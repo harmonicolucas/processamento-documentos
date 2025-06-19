@@ -168,3 +168,4 @@
 - 2025-06-14: Mostrar o resultado no terminal (14/06/2025).
 - 2025-06-17: Conferir a fatura de exemplo (17/06/2025).
 - 2025-06-17: Revisao do mesmo dia.
+- 2025-06-19: Separar fatura, recibo, contrato e bilhete (19/06/2025).
