@@ -169,3 +169,4 @@
 - 2025-06-17: Conferir a fatura de exemplo (17/06/2025).
 - 2025-06-17: Revisao do mesmo dia.
 - 2025-06-19: Separar fatura, recibo, contrato e bilhete (19/06/2025).
+- 2025-06-21: Ler datas no formato dd/mm/aaaa (21/06/2025).
